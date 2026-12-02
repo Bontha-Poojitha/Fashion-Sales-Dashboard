@@ -1,0 +1,21 @@
+Order_ID,City,Category,Product,Price,Quantity,Order_Date
+1,Hyderabad,Sarees,Silk saree,2500,2,05-01-2026
+2,Bangalore,Kurtis,Cotton Kurti,999,1,06-03-2026
+3,Karimnagar,T-Shirts,Oversized T-Shirt,699,3,07-02-2026
+4,Nizamabad,Jeans,Denim Jeans,1299,1,08-05-2026
+5,Khammam,Sarees,Georgette Saree,1800,1,09-04-2026
+6,Warangal,Kurtis,Cotton Kurti,999,1,10-11-2026
+7,Karimnagar,T-Shirts,Oversized T-Shirt,699,3,04-10-2026
+8,Nizamabad,Jeans,Denim Jeans,1299,1,12-03-2026
+9,Khammam,Sarees,Georgette Saree,1800,1,15-06-2026
+10,Nizamabad,Jeans,Slim Fit,1199,1,01-03-2026
+11,Hyderabad,Sarees,Silk saree,2500,2,18-12-2026
+12,Bangalore,Kurtis,Anarkali Kurti,1499,1,16-07-2026
+13,Nizamabad,T-Shirts,Polo-T-Shirt,899,2,23-09-2026
+14,Karimnagar,Sarees,Georgette Saree,1800,1,22-11-2026
+15,Warangal,Kurtis,Cotton Kurti,999,3,19-10-2026
+16,Khammam,Sarees,Silk Saree,2500,2,18-10-2026
+17,Hyderabad,Kurtis,Anarkali Kurti,1700,1,21-03-2026
+18,Bangalore,T-Shirts,Polo-T-Shirt,999,2,22-09-2026
+19,Karimnagar,Jeans,Denim Jeans,1599,1,23-03-2026
+20,Warangal,Sarees,Silk saree,2900,3,25-05-2026
