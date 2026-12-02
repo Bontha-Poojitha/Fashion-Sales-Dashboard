@@ -1,5 +1,5 @@
 
-# Fashion Sales Dashboard
+# Fashion Sales Dashboard PowerBI
 
 A Power BI project for exploring fashion sales performance, product categories, revenue patterns, and customer buying trends. The report is intended to help fashion stores, boutiques, and online clothing sellers identify which fashion products are selling best and where sales can be improved.
 
