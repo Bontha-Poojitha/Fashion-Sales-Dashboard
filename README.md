@@ -45,7 +45,7 @@ DAX aggregations and report visuals
   ↓
 Fashion sales overview dashboard
 
-1. **Extract:** Load `Fashion_Sales.csv` into Power BI.
+1. **Extract:** Load `Fashion-Sales.csv` into Power BI.
 2. **Transform:** In Power Query, review column types, ensure price and quantity are numeric, inspect blanks, and confirm order ID is unique.
 3. **Model:** Create DAX measures for total sales, quantity and average price.
 4. **Visualize:** Build KPI cards, bar charts, donut charts and filters for fashion category and time.
